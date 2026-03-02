@@ -1,0 +1,57 @@
+.stars-display {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+  padding: 0.6rem 1rem;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  border: 2px solid #f2c4cd;
+  min-width: 140px;
+
+  &__level {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+
+  &__emoji {
+    font-size: 1.5rem;
+  }
+
+  &__level-name {
+    font-family: 'Alegreya', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #051f45;
+  }
+
+  &__stars {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  &__star-icon {
+    font-size: 1rem;
+  }
+
+  &__count {
+    font-family: 'Muli', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #051f45;
+  }
+
+  &__next {
+    font-family: 'Muli', sans-serif;
+    font-size: 0.7rem;
+    color: #777;
+    white-space: nowrap;
+
+    &--max {
+      color: #f5b731;
+      font-weight: 600;
+    }
+  }
+}

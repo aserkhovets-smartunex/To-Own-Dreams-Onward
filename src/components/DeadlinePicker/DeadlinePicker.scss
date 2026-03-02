@@ -1,0 +1,48 @@
+.deadline-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  position: relative;
+
+  &__trigger {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    padding: 4px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    transition: background 0.2s;
+
+    &:hover {
+      background: #fef0f3;
+    }
+
+    &--active {
+      background: #fef0f3;
+    }
+  }
+
+  &__date {
+    font-family: 'Muli', sans-serif;
+    font-size: 0.75rem;
+    color: #051f45;
+  }
+
+  &__clear {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.7rem;
+    color: #999;
+    padding: 2px 4px;
+    border-radius: 50%;
+
+    &:hover {
+      background: #f2c4cd;
+      color: #051f45;
+    }
+  }
+}
